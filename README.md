@@ -171,4 +171,4 @@ Try the live app: **[Football Predictor App](https://foot-match-predictor.stream
 **Created by Hamza Bouchenou**
 
 
-*Last Update: January 2025*
+*Last Update: January 2026*
